@@ -5,6 +5,7 @@ import { StudentAuthRouter } from "./module/Auth/auth.student.route.js";
 const app = express();
 
 app.use(cors());
+app.use(express.json());
 app.get('/', (_req: Request, res: Response) => {
        res.json({ message: "Welcome to the API" });
 });

@@ -38,7 +38,9 @@ export const JsonNull = runtime.JsonNull;
  * @see https://www.prisma.io/docs/concepts/components/prisma-client/working-with-fields/working-with-json-fields#filtering-on-a-json-field
  */
 export const AnyNull = runtime.AnyNull;
-export const ModelName = {};
+export const ModelName = {
+    User: 'User'
+};
 /*
  * Enums
  */
@@ -48,4 +50,20 @@ export const TransactionIsolationLevel = runtime.makeStrictEnum({
     RepeatableRead: 'RepeatableRead',
     Serializable: 'Serializable'
 });
+export const UserScalarFieldEnum = {
+    id: 'id',
+    email: 'email',
+    password: 'password',
+    fullName: 'fullName',
+    createdAt: 'createdAt'
+};
+export const SortOrder = {
+    asc: 'asc',
+    desc: 'desc'
+};
+export const UserOrderByRelevanceFieldEnum = {
+    email: 'email',
+    password: 'password',
+    fullName: 'fullName'
+};
 //# sourceMappingURL=prismaNamespaceBrowser.js.map

@@ -3,7 +3,7 @@
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 import { PrismaClient } from "../../generated/prisma/client.js";
-import { PrismaPg } from "@prisma/adapter-pg";
+import { PrismaMariaDb } from "@prisma/adapter-mariadb";
 
 type StudentPrismaClient = PrismaClient & {
   student: {
@@ -27,12 +27,15 @@ type StudentPrismaClient = PrismaClient & {
   };
 };
 
-const prisma = new PrismaClient({
-  adapter: new PrismaPg({
-    connectionString: process.env.DATABASE_URL,
-  }),
-}) as StudentPrismaClient;
+const adapter = new PrismaMariaDb({
+  host: process.env.DATABASE_HOST,
+  user: process.env.DATABASE_USER,
+  password: process.env.DATABASE_PASSWORD,
+  database: process.env.DATABASE_NAME,
+  connectionLimit: 2,
+});
 
+const prisma = new PrismaClient({adapter}) as StudentPrismaClient;
 // LOGIN STUDENT SERVICE
 export const loginStudentService = async (
   email: string,

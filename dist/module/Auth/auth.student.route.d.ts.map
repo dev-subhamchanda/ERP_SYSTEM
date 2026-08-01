@@ -1,1 +1,1 @@
-{"version":3,"file":"auth.student.route.d.ts","sourceRoot":"","sources":["../../../src/module/Auth/auth.student.route.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AAGjC,QAAA,MAAM,MAAM,EAAE,MAAiB,CAAC;AAIhC,OAAO,EAAE,MAAM,IAAI,iBAAiB,EAAE,CAAC"}
+{"version":3,"file":"auth.student.route.d.ts","sourceRoot":"","sources":["../../../src/module/Auth/auth.student.route.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AAGjC,QAAA,MAAM,MAAM,EAAE,MAAiB,CAAC;AAOhC,OAAO,EAAE,MAAM,IAAI,iBAAiB,EAAE,CAAC"}
