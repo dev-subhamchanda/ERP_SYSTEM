@@ -29,7 +29,7 @@ const registerStudent = async (req: Request, res: Response) => {
     fullName: string;
   };
   try {
-    console.log("Registering student with email:", email, "and fullName:", fullName);
+    
     const createStudent = await registerStudentService(email, password, fullName);
     res.status(201).json({
       message: "Student registered successfully",

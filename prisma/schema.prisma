@@ -12,7 +12,7 @@ datasource db {
   provider = "mysql"
 }
 
-  model User {
+  model user {
   id        Int      @id @default(autoincrement())
   email     String   @unique
   password  String
